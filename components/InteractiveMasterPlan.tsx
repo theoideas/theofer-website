@@ -700,7 +700,7 @@ const lotesData = [
   {
     "id": "1788900171317",
     "name": "Lote III-07",
-    "status": "disponible",
+    "status": "vendido",
     "points": [
       {
         "x": 67.7,
@@ -723,7 +723,7 @@ const lotesData = [
   {
     "id": "1788900182470",
     "name": "Lote III-08",
-    "status": "disponible",
+    "status": "vendido",
     "points": [
       {
         "x": 67.7,
@@ -746,7 +746,7 @@ const lotesData = [
   {
     "id": "1788900190599",
     "name": "Lote III-09",
-    "status": "disponible",
+    "status": "vendido",
     "points": [
       {
         "x": 67.7,
@@ -769,7 +769,7 @@ const lotesData = [
   {
     "id": "1788900200533",
     "name": "Lote III-10",
-    "status": "disponible",
+    "status": "vendido",
     "points": [
       {
         "x": 67.7,
